@@ -1,7 +1,7 @@
 
     @font-face {
       font-family: 'Perfect Lemonade';
-      src: url('../fonts/PerfectLemonade.otf') format('opentype');
+      src: url('PerfectLemonade.otf') format('opentype');
       font-weight: 400 700;
       font-style: normal;
       font-display: swap;

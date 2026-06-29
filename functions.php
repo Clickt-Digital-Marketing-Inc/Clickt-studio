@@ -63,20 +63,20 @@ add_action(
 		);
 
 		// GSAP core + plugins (self-hosted, GSAP Standard License). Loaded in footer.
-		wp_enqueue_script( 'gsap', $uri . '/assets/js/gsap/gsap.min.js', array(), '3.15.0', true );
-		wp_enqueue_script( 'gsap-scrolltrigger', $uri . '/assets/js/gsap/ScrollTrigger.min.js', array( 'gsap' ), '3.15.0', true );
-		wp_enqueue_script( 'gsap-splittext', $uri . '/assets/js/gsap/SplitText.min.js', array( 'gsap' ), '3.15.0', true );
+		wp_enqueue_script( 'gsap', $uri . '/gsap.min.js', array(), '3.15.0', true );
+		wp_enqueue_script( 'gsap-scrolltrigger', $uri . '/ScrollTrigger.min.js', array( 'gsap' ), '3.15.0', true );
+		wp_enqueue_script( 'gsap-splittext', $uri . '/SplitText.min.js', array( 'gsap' ), '3.15.0', true );
 
 		$gsap_deps = array( 'gsap', 'gsap-scrolltrigger', 'gsap-splittext' );
 
 		if ( $is_home ) {
-			wp_enqueue_style( 'clickt-home', $uri . '/assets/css/home.css', array(), $ver );
-			wp_enqueue_script( 'clickt-home', $uri . '/assets/js/home.js', $gsap_deps, $ver, true );
+			wp_enqueue_style( 'clickt-home', $uri . '/home.css', array(), $ver );
+			wp_enqueue_script( 'clickt-home', $uri . '/home.js', $gsap_deps, $ver, true );
 		}
 
 		if ( $is_pricing ) {
-			wp_enqueue_style( 'clickt-pricing', $uri . '/assets/css/pricing.css', array(), $ver );
-			wp_enqueue_script( 'clickt-pricing', $uri . '/assets/js/pricing.js', $gsap_deps, $ver, true );
+			wp_enqueue_style( 'clickt-pricing', $uri . '/pricing.css', array(), $ver );
+			wp_enqueue_script( 'clickt-pricing', $uri . '/pricing.js', $gsap_deps, $ver, true );
 		}
 	}
 );
