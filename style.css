@@ -1,0 +1,16 @@
+/*
+Theme Name: Clickt Studio Child
+Theme URI: https://clickt.ca
+Description: Bricks child theme for Clickt Studio. Provides standalone full-page templates (Home, Pricing) with custom fonts, styles, and GSAP animations. Built by Clickt Studio.
+Author: Clickt Studio
+Author URI: https://clickt.ca
+Template: bricks
+Version: 1.0.0
+Text Domain: clickt-studio-child
+*/
+
+/*
+ * Page-specific styles live in /assets/css/home.css and /assets/css/pricing.css
+ * and are enqueued conditionally from functions.php. This file only carries the
+ * child-theme header that WordPress requires.
+ */
